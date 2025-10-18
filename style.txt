@@ -1,1 +1,2 @@
 This is a style text file
+this file is updated as version 2
